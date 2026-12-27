@@ -16,6 +16,14 @@ Northstar Paper is fictional. This exercise uses synthetic data to demonstrate a
 
 Control 2 has two exceptions in twenty alert assignments. Inspect the workpaper, compare its sample with the approved evidence and review the related exception. In the full-stack lab record a later clean retest for control 2 and document resolution in the exceptions register. Check the review date before closing the gap.
 
+## Snapshot findings
+
+26 of 60 scenarios are ready for internal review. Eighteen lack accepted current evidence, ten have a failed latest test, and fifteen have open exceptions. These sets overlap.
+
+**Recommended next step** — Create a unique work list by control ID. Separate requests for missing evidence from remediation of an observed failure, then retest the affected population.
+
+These results describe the bundled synthetic exercise. Time-based values can change on local refresh or rebuild.
+
 ## Guided review
 
 1. Use the summary and chart to identify the largest concentration. Select a nonempty bar to inspect its records.
@@ -30,6 +38,8 @@ The exercise applies five illustrative references across twelve business scopes.
 The analysis and demo fixtures are in [domain.py](domain.py). Reference material is provided for context. Local scoring choices and illustrative mappings have no official standing.
 
 [AICPA 2017 Trust Services Criteria with revised points of focus (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) · [AICPA mapping resources](https://www.aicpa-cima.com/resources/article/get-mappings-relevant-to-the-soc-suite-of-services)
+
+The [Microsoft SOC 2 implementation catalog](https://learn.microsoft.com/en-us/azure/governance/policy/samples/soc-2) provides additional identifier context. The scenarios are original illustrations.
 
 ## Architecture
 
