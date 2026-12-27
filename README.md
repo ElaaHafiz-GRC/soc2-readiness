@@ -2,9 +2,11 @@
 
 **What prevents the assurance team from presenting a defensible evidence package at the next walkthrough?**
 
-[Interactive demo](docs/index.html) · [Example executive PDF](example.pdf) · [Mobile view](mobile.png) · [Original lab](README-v1.md)
+**[Live Demo](https://elaahafiz-grc.github.io/soc2-readiness/)** · [Offline HTML](docs/index.html) · [Example executive PDF](example.pdf) · [Mobile view](mobile.png) · [Original lab](README-v1.md)
 
-Open the self-contained demo locally by downloading `docs/index.html` and opening it in a browser. GitHub file view displays source. The same folder is ready for Pages after review.
+Open the self-contained demo locally by downloading `docs/index.html` and opening it in a browser. GitHub file view displays source.
+
+The public demo runs entirely in your browser with synthetic records. Review flags are temporary. Use the local FastAPI edition to edit source records and save revisions.
 
 ![Running application dashboard](dashboard.png)
 
@@ -77,7 +79,7 @@ python capture.py
 python verify_demo.py
 ```
 
-Local Windows result — 7 passed, 1 warning in 21.84s. The Starlette test client emitted a deprecation warning. Both Chromium scripts passed. The local review also ran axe-core on the initial browser dashboard and parsed the downloaded PDF. The CI workflow repeats the build, pytest and browser scripts. No hosted CI result is claimed. Running the scripts regenerates screenshots and the PDF.
+Local Windows result — 7 passed, 1 warning in 21.84s. The Starlette test client emitted a deprecation warning. Both Chromium scripts passed. The local review also ran axe-core on the initial browser dashboard and parsed the downloaded PDF. The CI workflow repeats the build, pytest and browser scripts. [View GitHub Actions runs](https://github.com/ElaaHafiz-GRC/soc2-readiness/actions/workflows/verify.yml). Running the scripts regenerates screenshots and the PDF.
 
 ## Boundaries and authorship
 
