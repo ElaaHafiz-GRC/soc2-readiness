@@ -1,0 +1,102 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /R 4 0 R /B 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4781 >>
+stream
+0.065 0.13 0.22 rg 0 718 612 74 re f
+1 1 1 rg BT /B 9 Tf 34 769 Td (NORTHSTAR PAPER     /     EXECUTIVE REVIEW     /     SYNTHETIC DATA) Tj ET
+1 1 1 rg BT /B 20 Tf 34 737 Td (SOC 2 readiness) Tj ET
+0.02 0.39 0.36 rg BT /B 14 Tf 34 689 Td (Portfolio overview) Tj ET
+0.93 0.96 0.97 rg 34 614 132 60 re f
+0.30 0.37 0.46 rg BT /R 8 Tf 40 655 Td (Ready for review) Tj ET
+0.065 0.13 0.22 rg BT /B 17 Tf 40 629 Td (26/60) Tj ET
+0.93 0.96 0.97 rg 172 614 132 60 re f
+0.30 0.37 0.46 rg BT /R 8 Tf 178 655 Td (Evidence gaps) Tj ET
+0.065 0.13 0.22 rg BT /B 17 Tf 178 629 Td (18) Tj ET
+0.93 0.96 0.97 rg 310 614 132 60 re f
+0.30 0.37 0.46 rg BT /R 8 Tf 316 655 Td (Latest tests failed) Tj ET
+0.065 0.13 0.22 rg BT /B 17 Tf 316 629 Td (10) Tj ET
+0.93 0.96 0.97 rg 448 614 132 60 re f
+0.30 0.37 0.46 rg BT /R 8 Tf 454 655 Td (Controls with exceptions) Tj ET
+0.065 0.13 0.22 rg BT /B 17 Tf 454 629 Td (15) Tj ET
+0.02 0.39 0.36 rg BT /B 13 Tf 34 586 Td (Decision focus) Tj ET
+0.065 0.13 0.22 rg BT /R 10 Tf 34 566 Td (Return unsupported evidence to its owner. Confirm sample exceptions are addressed before ) Tj ET
+0.065 0.13 0.22 rg BT /R 10 Tf 34 552 Td (marking a control ready. ) Tj ET
+0.02 0.39 0.36 rg BT /B 12 Tf 34 515 Td (Priority groups   /   matching records vs total) Tj ET
+0.065 0.13 0.22 rg BT /R 9 Tf 34 491 Td (A1.3) Tj ET
+0.88 0.92 0.94 rg 215 491 278 7 re f
+0.02 0.39 0.36 rg 215 491 185.33333333333334 7 re f
+0.065 0.13 0.22 rg BT /R 9 Tf 505 491 Td (8 / 12) Tj ET
+0.065 0.13 0.22 rg BT /R 9 Tf 34 473 Td (CC7.2) Tj ET
+0.88 0.92 0.94 rg 215 473 278 7 re f
+0.02 0.39 0.36 rg 215 473 162.16666666666666 7 re f
+0.065 0.13 0.22 rg BT /R 9 Tf 505 473 Td (7 / 12) Tj ET
+0.065 0.13 0.22 rg BT /R 9 Tf 34 455 Td (CC8.1) Tj ET
+0.88 0.92 0.94 rg 215 455 278 7 re f
+0.02 0.39 0.36 rg 215 455 162.16666666666666 7 re f
+0.065 0.13 0.22 rg BT /R 9 Tf 505 455 Td (7 / 12) Tj ET
+0.065 0.13 0.22 rg BT /R 9 Tf 34 437 Td (CC9.2) Tj ET
+0.88 0.92 0.94 rg 215 437 278 7 re f
+0.02 0.39 0.36 rg 215 437 162.16666666666666 7 re f
+0.065 0.13 0.22 rg BT /R 9 Tf 505 437 Td (7 / 12) Tj ET
+0.02 0.39 0.36 rg BT /B 13 Tf 34 398 Td (Controls / Readiness gaps   /   60 in selection) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 34 379 Td (Top records by priority     |     ID, name, outcome, score and analyst disposition) Tj ET
+0.065 0.13 0.22 rg BT /B 10 Tf 34 349 Td (#2  Monitoring exceptions) Tj ET
+0.02 0.39 0.36 rg BT /B 9 Tf 313 349 Td (Failed / 100) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 481 349 Td (Unreviewed) Tj ET
+0.30 0.37 0.46 rg BT /R 8 Tf 34 334 Td (Operations  -  CC7.2   Resolve unassigned alerts   Due 2027-05-01   Open exception) Tj ET
+0.065 0.13 0.22 rg BT /B 10 Tf 34 309 Td (#25  Payroll / Recovery testing) Tj ET
+0.02 0.39 0.36 rg BT /B 9 Tf 313 309 Td (Failed / 100) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 481 309 Td (Unreviewed) Tj ET
+0.30 0.37 0.46 rg BT /R 8 Tf 34 294 Td (Resilience  -  A1.3   Schedule walkthrough   Due 2027-05-14   Open exception) Tj ET
+0.065 0.13 0.22 rg BT /B 10 Tf 34 269 Td (#37  Support / Supplier oversight) Tj ET
+0.02 0.39 0.36 rg BT /B 9 Tf 313 269 Td (Failed / 100) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 481 269 Td (Unreviewed) Tj ET
+0.30 0.37 0.46 rg BT /R 8 Tf 34 254 Td (Procurement  -  CC9.2   Refresh assurance report   Due 2027-03-18   Open exception) Tj ET
+0.065 0.13 0.22 rg BT /B 10 Tf 34 229 Td (#62  Dispatch / Monitoring exceptions) Tj ET
+0.02 0.39 0.36 rg BT /B 9 Tf 313 229 Td (Failed / 100) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 481 229 Td (Unreviewed) Tj ET
+0.30 0.37 0.46 rg BT /R 8 Tf 34 214 Td (Operations  -  CC7.2   Resolve unassigned alerts   Due 2027-05-26   Open exception) Tj ET
+0.065 0.13 0.22 rg BT /B 10 Tf 34 189 Td (#74  Identity hub / Logical access approval) Tj ET
+0.02 0.39 0.36 rg BT /B 9 Tf 313 189 Td (Failed / 100) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 481 189 Td (Unreviewed) Tj ET
+0.30 0.37 0.46 rg BT /R 8 Tf 34 174 Td (Identity  -  CC6.1   Request authorization records   Due 2027-03-13   Open exception) Tj ET
+0.065 0.13 0.22 rg BT /B 10 Tf 34 149 Td (#111  Warehouse / Change authorization) Tj ET
+0.02 0.39 0.36 rg BT /B 9 Tf 313 149 Td (Failed / 100) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 481 149 Td (Unreviewed) Tj ET
+0.30 0.37 0.46 rg BT /R 8 Tf 34 134 Td (Engineering  -  CC8.1   Collect release register   Due 2027-03-25   Open exception) Tj ET
+0.065 0.13 0.22 rg BT /B 10 Tf 34 109 Td (#136  Finance / Logical access approval) Tj ET
+0.02 0.39 0.36 rg BT /B 9 Tf 313 109 Td (Failed / 100) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 481 109 Td (Unreviewed) Tj ET
+0.30 0.37 0.46 rg BT /R 8 Tf 34 94 Td (Identity  -  CC6.1   Request authorization records   Due 2027-05-16   Open exception) Tj ET
+0.30 0.37 0.46 rg BT /R 9 Tf 34 37 Td (Generated 2026-12-27 UTC    /    Illustrative analysis only    /    See JSON for the full selection.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000249 00000 n 
+0000000319 00000 n 
+0000000394 00000 n 
+trailer
+<< /Root 1 0 R /Size 7 >>
+startxref
+5226
+%%EOF
