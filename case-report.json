@@ -1,0 +1,22 @@
+{
+  "Dataset": "Northstar Paper / Synthetic",
+  "Report": "Readiness workpaper",
+  "Control": "#2 · Monitoring exceptions",
+  "Criterion": "CC7.2",
+  "Owner": "Operations",
+  "Scope": "Northstar services · 2025-07-01 to 2026-06-30",
+  "Approach": "Type II",
+  "Design": "Suitable",
+  "Evidence request": "Accepted",
+  "Evidence reference": "R-204",
+  "Procedure": "Inspect alert handling",
+  "Original workpaper": "Two late assignments / 2 exceptions in 20",
+  "Sample": "Systematic · 0 of 20 exceptions · Verified follow-up tickets",
+  "Test": "Passed",
+  "Finding": "Resolved",
+  "Response": "Fixed assignment routing",
+  "Conclusion": "Ready",
+  "Scoped readiness": "27/64 · All criteria",
+  "All failed samples": "10/48",
+  "Session trail": "4 / #2 resolved after retest | 3 / #2 Systematic · 0 of 20 exceptions · Verified follow-up tickets | 2 / #2 remediation Fixed assignment routing | 1 / #2 Accepted R-204"
+}
